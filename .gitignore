@@ -1,0 +1,27 @@
+# Локальные настройки и временные файлы
+.vscode/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.db
+*.sqlite*
+
+# Личные материалы и старый датасет
+/Защита.md
+/adult.data
+
+# Локальные сервисы мониторинга
+/evidently_workspace/
+/prometheus-*.windows-amd64/
+/mlruns/
+
+# Из результатов задания №5 сохраняем только DAG и отчёт
+/mlops_results/*
+!/mlops_results/dags/
+/mlops_results/dags/*
+!/mlops_results/dags/citibike_mlops.py
+!/mlops_results/citibike/
+/mlops_results/citibike/*
+!/mlops_results/citibike/ab_report.json
