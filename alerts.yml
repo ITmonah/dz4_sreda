@@ -1,0 +1,6 @@
+groups:
+  - name: model_quality
+    rules:
+      - alert: LowModelF1
+        expr: model_f1 < 0.80
+        for: 6s
